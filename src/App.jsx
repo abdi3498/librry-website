@@ -323,7 +323,7 @@ function App() {
         <p>Make room for something wonderful in your inbox.</p>
         <form onSubmit={(e) => {
           e.preventDefault();
-          alert("Thank you for joining BookHaven!");
+          alert("Thank you for joining BookHaven and congrats!");
           e.target.reset();
         }}>
           <input type="email" placeholder="Enter your email address" required />
