@@ -97,7 +97,7 @@ function App() {
       <nav className="navbar">
         <a href="#" className="logo">
           <span className="logo-icon">✦</span>
-          Book<span>Haven.</span>
+          Book<span>Havens.</span>
         </a>
 
         <div className="nav-links">
